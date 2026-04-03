@@ -1,0 +1,10 @@
+bin/
+*.class
+transactions.txt
+userGraph.txt
+userMap.txt
+keyMap.txt
+cluster_summary.txt
+block_lookup_summary.txt
+cp1.txt
+cp2.txt
